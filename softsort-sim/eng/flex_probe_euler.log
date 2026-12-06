@@ -1,0 +1,14 @@
+grid_full nq 81 nv 81 nbody 28 nflex 1 nvert 27 jtypes [2]
+WARNING: Nan, Inf or huge value in QACC at DOF 38. The simulation is unstable. Time = 0.0180.
+
+grid_full sim 250 steps 0.006 s  zmin 0.0167 zmax 0.0417 nan False
+grid_tri nq 24 nv 24 nbody 9 nflex 1 nvert 27 jtypes [2]
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 0.0520.
+
+grid_tri sim 500 steps 0.005 s  zmin 0.0169 zmax 0.0419 nan False
+ellip_tri nq 24 nv 24 nbody 9 nflex 1 nvert 99 jtypes [2]
+ellip_tri sim 500 steps 0.009 s  zmin 0.0003 zmax 0.0401 nan False
+render_rigid nq 7 nv 6 nbody 2 nflex 0 nvert 0 jtypes [0]
+render_rigid sim 10 steps 0.0 s  zmin 0.0 zmax 0.0 nan False
+render_rigid render (240, 320, 3) 49 0.055 s
+DONE

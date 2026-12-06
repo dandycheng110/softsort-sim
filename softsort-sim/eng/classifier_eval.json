@@ -1,0 +1,30 @@
+{
+ "n_train": 21,
+ "n_val": 142,
+ "epochs": 0,
+ "loss": [],
+ "accuracy": {
+  "rigid_wood": "36/36",
+  "rigid_cloth": "30/34",
+  "soft_wood": "30/36",
+  "soft_cloth": "27/36"
+ },
+ "per_object": {
+  "screw_m6x10": "11/11",
+  "hex_nut_m10": "10/11",
+  "wood_cube": "12/12",
+  "aa_battery": "12/12",
+  "bottle_cap": "12/12",
+  "bolt_m8x30": "9/12",
+  "sponge": "12/12",
+  "tea_bag": "3/12",
+  "pom_pom": "12/12",
+  "paper_ball": "11/12",
+  "marshmallow": "7/12",
+  "dish_cloth": "12/12"
+ },
+ "seconds_data": 8.8,
+ "seconds_train_gpu": 0.0,
+ "device": "Radeon 8060S Graphics",
+ "hip": "7.13.99004-3309c6114a"
+}

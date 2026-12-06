@@ -1,0 +1,2 @@
+# 結果檔用 SHA-256 釘住，換行字元不能被 git 改掉（Windows 版 git 預設會把 LF 換成 CRLF，雜湊就對不上）
+* -text

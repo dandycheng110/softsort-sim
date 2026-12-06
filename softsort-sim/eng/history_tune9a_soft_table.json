@@ -1,0 +1,72 @@
+{
+ "S1_first_version": {
+  "success": 34,
+  "n": 48,
+  "stuck": 8,
+  "unstable": 0,
+  "per_obj": {
+   "sponge": "2/8 lift 8/8",
+   "tea_bag": "2/8 lift 8/8",
+   "pom_pom": "7/8 lift 7/8",
+   "paper_ball": "8/8 lift 8/8",
+   "marshmallow": "7/8 lift 7/8",
+   "dish_cloth": "8/8 lift 8/8"
+  }
+ },
+ "S2_+grip_pads": {
+  "success": 38,
+  "n": 48,
+  "stuck": 6,
+  "unstable": 0,
+  "per_obj": {
+   "sponge": "2/8 lift 8/8",
+   "tea_bag": "4/8 lift 7/8",
+   "pom_pom": "8/8 lift 8/8",
+   "paper_ball": "8/8 lift 8/8",
+   "marshmallow": "8/8 lift 8/8",
+   "dish_cloth": "8/8 lift 8/8"
+  }
+ },
+ "S3_+gentle_squeeze20": {
+  "success": 41,
+  "n": 48,
+  "stuck": 7,
+  "unstable": 0,
+  "per_obj": {
+   "sponge": "2/8 lift 8/8",
+   "tea_bag": "7/8 lift 8/8",
+   "pom_pom": "8/8 lift 8/8",
+   "paper_ball": "8/8 lift 8/8",
+   "marshmallow": "8/8 lift 8/8",
+   "dish_cloth": "8/8 lift 8/8"
+  }
+ },
+ "S4_+bigger_boxes": {
+  "success": 45,
+  "n": 48,
+  "stuck": 1,
+  "unstable": 0,
+  "per_obj": {
+   "sponge": "8/8 lift 8/8",
+   "tea_bag": "5/8 lift 8/8",
+   "pom_pom": "8/8 lift 8/8",
+   "paper_ball": "8/8 lift 8/8",
+   "marshmallow": "8/8 lift 8/8",
+   "dish_cloth": "8/8 lift 8/8"
+  }
+ },
+ "S5_+object_centred_drop_slow_carry_wide_release": {
+  "success": 46,
+  "n": 48,
+  "stuck": 0,
+  "unstable": 0,
+  "per_obj": {
+   "sponge": "8/8 lift 8/8",
+   "tea_bag": "6/8 lift 8/8",
+   "pom_pom": "8/8 lift 8/8",
+   "paper_ball": "8/8 lift 8/8",
+   "marshmallow": "8/8 lift 8/8",
+   "dish_cloth": "8/8 lift 8/8"
+  }
+ }
+}

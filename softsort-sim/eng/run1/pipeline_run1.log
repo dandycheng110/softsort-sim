@@ -1,0 +1,163 @@
+{"protocol_sha256": "d0e4c74a1fa2cb5e8a468fcaef0eb1e272ea9b578f86099d22b4c957a951a6a4", "gate_sha256": null, "bank_sha256": null, "clf_sha256": "acbbc0e7ac8b0bb2ca9cc8ef8571dc502791fc72debf5ba55999d7d698f0831f", "jobs": 500, "todo": 500, "workers": 6, "act_a": "/home/jovyan/softsort_yd/train/act_Aqt/checkpoints/last/pretrained_model", "act_b": "/home/jovyan/softsort_yd/train/act_Bqt/checkpoints/last/pretrained_model", "perc_mode": "cnn"}
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+25/500 6s ok sector-600032.json
+50/500 7s ok sector-601020.json
+75/500 8s ok sector-601046.json
+100/500 9s ok sector-602041.json
+125/500 10s ok sector-603024.json
+150/500 11s ok sector-604012.json
+175/500 12s ok sector-604045.json
+200/500 13s ok sector-605033.json
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+225/500 16s ok sector-600022.json
+250/500 18s ok sector-601004.json
+275/500 20s ok sector-601042.json
+300/500 22s ok sector-602026.json
+325/500 24s ok sector-603012.json
+350/500 26s ok sector-603046.json
+375/500 28s ok sector-604032.json
+400/500 30s ok sector-605020.json
+425/500 32s ok calib-400100.json
+450/500 36s ok calib-410103.json
+475/500 39s ok calib-400302.json
+500/500 44s ok calib-410304.json
+DONE 500 jobs in 44 s
+{
+ "gate_version": "softsort-gate/1.0",
+ "thresholds": {
+  "det_min": 0.9935,
+  "margin_min": 0.9893,
+  "food_min": 0.75,
+  "nonfood_min": 0.6,
+  "size_rel_tol": 0.6,
+  "fan_r": [
+   0.1175,
+   0.2425
+  ],
+  "fan_deg": [
+   -44.0,
+   44.0
+  ],
+  "gap_min": 0.004,
+  "load_min_rigid": 0.6148,
+  "load_min_soft": 0.0104,
+  "max_regrasp": 2
+ },
+ "provenance": {
+  "det_min": "10th percentile of det_score over 72 correctly classified calibration detections",
+  "margin_min": "10th percentile of class margin over the same detections",
+  "food_min": "fixed 0.75 by risk (a non-food item in the food box is the costly error)",
+  "nonfood_min": "fixed 0.60 by risk",
+  "load_min_rigid": "midpoint of 5th pct |load| when held (1.2) and 95th pct when not held (0.0297); n=28/12",
+  "load_min_soft": "midpoint of 5th pct |load| when held (0.0208) and 95th pct when not held (0.039); n=32/8",
+  "fan": "bounding box (+ half a grid step) of sector cells where the oracle succeeded on >= 4 of 6 objects (34/35 cells)"
+ },
+ "thresholds_sha256": "bd2ffcef96fff1e7080191d75f1c745902ccf867578b6e452d6920b26483f3ff",
+ "calibration_episodes": 80,
+ "sector_episodes": 210
+}
+{"protocol_sha256": "d0e4c74a1fa2cb5e8a468fcaef0eb1e272ea9b578f86099d22b4c957a951a6a4", "gate_sha256": "355f68474e1ef9ca5db084bcef296e543aab4bbe569a70a4236ff9ed9be54bba", "bank_sha256": null, "clf_sha256": "acbbc0e7ac8b0bb2ca9cc8ef8571dc502791fc72debf5ba55999d7d698f0831f", "jobs": 1400, "todo": 1400, "workers": 6, "act_a": "/home/jovyan/softsort_yd/train/act_Aqt/checkpoints/last/pretrained_model", "act_b": "/home/jovyan/softsort_yd/train/act_Bqt/checkpoints/last/pretrained_model", "perc_mode": "cnn"}
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+MIOpen(HIP): Warning [ParseAndLoadDb] File is unreadable: "/usr/local/lib/python3.12/dist-packages/_rocm_sdk_libraries_gfx1151/share/miopen/db/gfx1151_20.HIP.fdb.txt"
+25/1400 8s ok nominal-500300.json
+50/1400 12s ok nominal-520009.json
+75/1400 18s ok nominal-520304.json
+100/1400 21s ok nominal-500203.json
+125/1400 24s ok nominal-520002.json
+150/1400 29s ok nominal-520203.json
+175/1400 33s ok nominal-500107.json
+200/1400 34s ok nominal-500407.json
+225/1400 40s ok nominal-520204.json
+250/1400 43s ok nominal-500007.json
+275/1400 45s ok nominal-500401.json
+300/1400 50s ok nominal-520108.json
+325/1400 54s ok nominal-520309.json
+350/1400 55s ok nominal-500305.json
+375/1400 59s ok nominal-520102.json
+400/1400 64s ok cloth-500003.json
+425/1400 65s ok cloth-500300.json
+450/1400 68s ok cloth-520102.json
+475/1400 72s ok cloth-520207.json
+500/1400 74s ok cloth-500205.json
+525/1400 77s ok cloth-520007.json
+550/1400 80s ok cloth-520302.json
+575/1400 81s ok cloth-500106.json
+600/1400 82s ok cloth-500407.json
+625/1400 88s ok cloth-520204.json
+650/1400 92s ok cloth-500102.json
+675/1400 93s ok cloth-500401.json
+700/1400 96s ok cloth-520109.json
+725/1400 99s ok cloth-500005.json
+750/1400 100s ok cloth-500305.json
+775/1400 103s ok cloth-520103.json
+800/1400 108s ok shift-540003.json
+825/1400 110s ok shift-540301.json
+850/1400 111s ok shift-545101.json
+875/1400 112s ok shift-545308.json
+900/1400 114s ok shift-540204.json
+925/1400 116s ok shift-545002.json
+950/1400 119s ok shift-545206.json
+975/1400 121s ok shift-540201.json
+1000/1400 123s ok shift-545000.json
+1025/1400 124s ok shift-545206.json
+1050/1400 126s ok shift-540007.json
+1075/1400 128s ok shift-540402.json
+1100/1400 131s ok shift-545108.json
+1125/1400 135s ok shift-540005.json
+1150/1400 135s ok shift-540304.json
+1175/1400 138s ok shift-545102.json
+1200/1400 142s ok unseen-560002.json
+1225/1400 145s ok unseen-570003.json
+1250/1400 148s ok unseen-560010.json
+1275/1400 152s ok unseen-570106.json
+1300/1400 153s ok unseen-560019.json
+1325/1400 157s ok unseen-560005.json
+1350/1400 160s ok unseen-570100.json
+1375/1400 162s ok unseen-560015.json
+1400/1400 166s ok unseen-570109.json
+DONE 1400 jobs in 166 s
+{"python": "3.12.3", "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39", "torch": "2.9.1+rocm7.13.0", "hip": "7.13.99004-3309c6114a", "gpu": "Radeon 8060S Graphics", "mujoco": "3.9.0", "lerobot": "0.5.0", "transformers": "5.3.0", "numpy": "2.2.6", "act_A": {"path": "/home/jovyan/softsort_yd/train/act_Aqt/checkpoints/last/pretrained_model", "model_sha256": "2c3b8906ff5e3dfe3c6a2ec0da0bdf05ef1bec67cfe7ee4e106880f183d5b941", "steps": 20000, "seed": 1000, "batch_size": 64, "dataset": "local/softsort_Aqt"}, "act_B": {"path": "/home/jovyan/softsort_yd/train/act_Bqt/checkpoints/last/pretraine
+{"records": 1900, "files": 1904}
+[1] SHA-256 of 1904 files + manifest: PASS
+[2] protocol completeness: 1900 episodes, 0 missing, 0 duplicated: PASS
+[3] gate replay: 6475 decisions recomputed, 0 differ, 0 records with unknown thresholds: PASS
+[4] metrics recomputed from 1900 records match metrics.json: PASS
+ALL CHECKS PASS
+ok sector
+ok ablation
+ok two_numbers
+ok perception_fig
+ok training
+PIPELINE_DONE

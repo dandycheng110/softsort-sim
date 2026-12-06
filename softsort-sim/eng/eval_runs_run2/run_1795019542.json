@@ -1,0 +1,12 @@
+{
+ "protocol_sha256": "97b68a06ee723e2744355001c543012695ef563be63b030d3a60e8a3416294c3",
+ "gate_sha256": null,
+ "bank_sha256": null,
+ "clf_sha256": "acbbc0e7ac8b0bb2ca9cc8ef8571dc502791fc72debf5ba55999d7d698f0831f",
+ "jobs": 500,
+ "todo": 500,
+ "workers": 6,
+ "act_a": "/home/jovyan/softsort_yd/train/act_Aqt/checkpoints/last/pretrained_model",
+ "act_b": "/home/jovyan/softsort_yd/train/act_Bqt/checkpoints/last/pretrained_model",
+ "perc_mode": "cnn"
+}

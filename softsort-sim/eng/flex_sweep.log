@@ -1,0 +1,15 @@
+base_implfast {"bad": 0, "zmin": 0.0009, "ext": [0.07, 0.04, 0.025]}
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 0.0520.
+
+euler {"bad": 1, "zmin": 0.0169, "ext": [0.07, 0.04, 0.025]}
+damp0 {"bad": 0, "zmin": 0.0009, "ext": [0.07, 0.04, 0.025]}
+solref01 {"bad": 0, "zmin": 0.0008, "ext": [0.07, 0.04, 0.025]}
+dt001 {"bad": 0, "zmin": 0.0009, "ext": [0.07, 0.04, 0.025]}
+E3e5 {"bad": 0, "zmin": 0.0009, "ext": [0.07, 0.04, 0.025]}
+E3e3 {"bad": 0, "zmin": 0.0009, "ext": [0.0702, 0.0402, 0.0248]}
+uniform {"bad": 0, "zmin": 0.0009, "ext": [0.0699, 0.04, 0.025]}
+mass03 {"bad": 0, "zmin": 0.0009, "ext": [0.0701, 0.0401, 0.0249]}
+condim3 {"bad": 0, "zmin": 0.0009, "ext": [0.07, 0.04, 0.025]}
+dt005 {"bad": 0, "zmin": 0.0009, "ext": [0.07, 0.04, 0.025]}
+dt005_sol02 {"bad": 0, "zmin": 0.0007, "ext": [0.07, 0.04, 0.025]}
+DONE

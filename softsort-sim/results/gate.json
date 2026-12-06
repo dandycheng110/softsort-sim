@@ -1,0 +1,35 @@
+{
+ "calibration_episodes": 80,
+ "gate_version": "softsort-gate/1.1",
+ "provenance": {
+  "det_min": "10th percentile of det_score over 72 correctly classified calibration detections",
+  "fan": "bounding box (+ half a grid step) of sector cells where the oracle succeeded on >= 4 of 6 objects (34/35 cells)",
+  "food_min": "fixed 0.75 by risk (a non-food item in the food box is the costly error)",
+  "load_min_rigid": "midpoint of 5th pct |load| when held (1.2) and 95th pct when not held (0.0324); n=31/9",
+  "load_min_soft": "midpoint of 5th pct |load| when held (0.0077) and 95th pct when not held (0.0356); n=34/6",
+  "margin_min": "10th percentile of class margin over the same detections",
+  "nonfood_min": "fixed 0.60 by risk"
+ },
+ "sector_episodes": 210,
+ "thresholds": {
+  "det_min": 0.9876,
+  "fan_deg": [
+   -44.0,
+   44.0
+  ],
+  "fan_r": [
+   0.1175,
+   0.2425
+  ],
+  "food_min": 0.75,
+  "gap_min": 0.004,
+  "load_min_rigid": 0.6162,
+  "load_min_soft": 0.0038,
+  "margin_min": 0.9792,
+  "max_regrasp": 2,
+  "nonfood_min": 0.6,
+  "size_ref": "outline",
+  "size_rel_tol": 0.6
+ },
+ "thresholds_sha256": "baee39438af39e8759f7339da1166034b015572156b5e78f9601948477115c43"
+}

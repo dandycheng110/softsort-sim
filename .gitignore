@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 執行後才會產生的輸出
+raw_220/
+softsort-sim/raw/
+softsort-sim/train/
+softsort-sim/perception/

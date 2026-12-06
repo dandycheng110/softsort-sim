@@ -1,0 +1,3 @@
+Loading weights from local directory
+B success 3 / 18 mean dev 0.428
+[('sponge', 'table', 0.277), ('sponge', 'nonfood', 0.317), ('sponge', 'table', 0.173), ('tea_bag', 'table', 0.725), ('tea_bag', 'held', 0.376), ('tea_bag', 'table', 0.32), ('pom_pom', 'table', 0.581), ('pom_pom', 'table', 0.685), ('pom_pom', 'table', 0.377), ('paper_ball', 'table', 0.314), ('paper_ball', 'table', 0.403), ('paper_ball', 'table', 0.56), ('marshmallow', 'table', 0.432), ('marshmallow', 'table', 0.657), ('marshmallow', 'table', 0.316), ('dish_cloth', 'table', 0.391), ('dish_cloth', 'nonfood', 0.663), ('dish_cloth', 'nonfood', 0.133)]

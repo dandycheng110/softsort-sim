@@ -1,0 +1,7580 @@
+{
+ "n_records": 1900,
+ "sector_map": {
+  "act|aa_battery|0.130|-12.7": [
+   0,
+   1
+  ],
+  "act|aa_battery|0.130|-25.3": [
+   0,
+   1
+  ],
+  "act|aa_battery|0.130|-38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.130|0.0": [
+   0,
+   1
+  ],
+  "act|aa_battery|0.130|12.7": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.130|25.3": [
+   0,
+   1
+  ],
+  "act|aa_battery|0.130|38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.155|-12.7": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.155|-25.3": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.155|-38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.155|0.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.155|12.7": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.155|25.3": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.155|38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.180|-12.7": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.180|-25.3": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.180|-38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.180|0.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.180|12.7": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.180|25.3": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.180|38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.205|-12.7": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.205|-25.3": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.205|-38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.205|0.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.205|12.7": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.205|25.3": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.205|38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.230|-12.7": [
+   0,
+   1
+  ],
+  "act|aa_battery|0.230|-25.3": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.230|-38.0": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.230|0.0": [
+   0,
+   1
+  ],
+  "act|aa_battery|0.230|12.7": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.230|25.3": [
+   1,
+   1
+  ],
+  "act|aa_battery|0.230|38.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.130|-12.7": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.130|-25.3": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.130|-38.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.130|0.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.130|12.7": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.130|25.3": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.130|38.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.155|-12.7": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.155|-25.3": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.155|-38.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.155|0.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.155|12.7": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.155|25.3": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.155|38.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.180|-12.7": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.180|-25.3": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.180|-38.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.180|0.0": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.180|12.7": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.180|25.3": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.180|38.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.205|-12.7": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.205|-25.3": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.205|-38.0": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.205|0.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.205|12.7": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.205|25.3": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.205|38.0": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.230|-12.7": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.230|-25.3": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.230|-38.0": [
+   1,
+   1
+  ],
+  "act|bolt_m8x30|0.230|0.0": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.230|12.7": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.230|25.3": [
+   0,
+   1
+  ],
+  "act|bolt_m8x30|0.230|38.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.130|-12.7": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.130|-25.3": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.130|-38.0": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.130|0.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.130|12.7": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.130|25.3": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.130|38.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.155|-12.7": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.155|-25.3": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.155|-38.0": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.155|0.0": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.155|12.7": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.155|25.3": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.155|38.0": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.180|-12.7": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.180|-25.3": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.180|-38.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.180|0.0": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.180|12.7": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.180|25.3": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.180|38.0": [
+   1,
+   1
+  ],
+  "act|bottle_cap|0.205|-12.7": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.205|-25.3": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.205|-38.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.205|0.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.205|12.7": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.205|25.3": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.205|38.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.230|-12.7": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.230|-25.3": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.230|-38.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.230|0.0": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.230|12.7": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.230|25.3": [
+   0,
+   1
+  ],
+  "act|bottle_cap|0.230|38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.130|-12.7": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.130|-25.3": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.130|-38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.130|0.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.130|12.7": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.130|25.3": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.130|38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.155|-12.7": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.155|-25.3": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.155|-38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.155|0.0": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.155|12.7": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.155|25.3": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.155|38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.180|-12.7": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.180|-25.3": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.180|-38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.180|0.0": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.180|12.7": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.180|25.3": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.180|38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.205|-12.7": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.205|-25.3": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.205|-38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.205|0.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.205|12.7": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.205|25.3": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.205|38.0": [
+   1,
+   1
+  ],
+  "act|hex_nut_m10|0.230|-12.7": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.230|-25.3": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.230|-38.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.230|0.0": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.230|12.7": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.230|25.3": [
+   0,
+   1
+  ],
+  "act|hex_nut_m10|0.230|38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.130|-12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.130|-25.3": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.130|-38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.130|0.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.130|12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.130|25.3": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.130|38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.155|-12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.155|-25.3": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.155|-38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.155|0.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.155|12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.155|25.3": [
+   1,
+   1
+  ],
+  "act|screw_m6x10|0.155|38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.180|-12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.180|-25.3": [
+   1,
+   1
+  ],
+  "act|screw_m6x10|0.180|-38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.180|0.0": [
+   1,
+   1
+  ],
+  "act|screw_m6x10|0.180|12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.180|25.3": [
+   1,
+   1
+  ],
+  "act|screw_m6x10|0.180|38.0": [
+   1,
+   1
+  ],
+  "act|screw_m6x10|0.205|-12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.205|-25.3": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.205|-38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.205|0.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.205|12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.205|25.3": [
+   1,
+   1
+  ],
+  "act|screw_m6x10|0.205|38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.230|-12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.230|-25.3": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.230|-38.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.230|0.0": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.230|12.7": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.230|25.3": [
+   0,
+   1
+  ],
+  "act|screw_m6x10|0.230|38.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.130|-12.7": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.130|-25.3": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.130|-38.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.130|0.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.130|12.7": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.130|25.3": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.130|38.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.155|-12.7": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.155|-25.3": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.155|-38.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.155|0.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.155|12.7": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.155|25.3": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.155|38.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.180|-12.7": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.180|-25.3": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.180|-38.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.180|0.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.180|12.7": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.180|25.3": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.180|38.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.205|-12.7": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.205|-25.3": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.205|-38.0": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.205|0.0": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.205|12.7": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.205|25.3": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.205|38.0": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.230|-12.7": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.230|-25.3": [
+   1,
+   1
+  ],
+  "act|wood_cube|0.230|-38.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.230|0.0": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.230|12.7": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.230|25.3": [
+   0,
+   1
+  ],
+  "act|wood_cube|0.230|38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.130|-12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.130|-25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.130|-38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.130|0.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.130|12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.130|25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.130|38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.155|-12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.155|-25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.155|-38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.155|0.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.155|12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.155|25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.155|38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.180|-12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.180|-25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.180|-38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.180|0.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.180|12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.180|25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.180|38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.205|-12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.205|-25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.205|-38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.205|0.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.205|12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.205|25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.205|38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.230|-12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.230|-25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.230|-38.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.230|0.0": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.230|12.7": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.230|25.3": [
+   1,
+   1
+  ],
+  "oracle|aa_battery|0.230|38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.130|-12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.130|-25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.130|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.130|0.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.130|12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.130|25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.130|38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.155|-12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.155|-25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.155|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.155|0.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.155|12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.155|25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.155|38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.180|-12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.180|-25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.180|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.180|0.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.180|12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.180|25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.180|38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.205|-12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.205|-25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.205|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.205|0.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.205|12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.205|25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.205|38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.230|-12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.230|-25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.230|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.230|0.0": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.230|12.7": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.230|25.3": [
+   1,
+   1
+  ],
+  "oracle|bolt_m8x30|0.230|38.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.130|-12.7": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.130|-25.3": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.130|-38.0": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.130|0.0": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.130|12.7": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.130|25.3": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.130|38.0": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.155|-12.7": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.155|-25.3": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.155|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.155|0.0": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.155|12.7": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.155|25.3": [
+   0,
+   1
+  ],
+  "oracle|bottle_cap|0.155|38.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.180|-12.7": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.180|-25.3": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.180|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.180|0.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.180|12.7": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.180|25.3": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.180|38.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.205|-12.7": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.205|-25.3": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.205|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.205|0.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.205|12.7": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.205|25.3": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.205|38.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.230|-12.7": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.230|-25.3": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.230|-38.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.230|0.0": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.230|12.7": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.230|25.3": [
+   1,
+   1
+  ],
+  "oracle|bottle_cap|0.230|38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.130|-12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.130|-25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.130|-38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.130|0.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.130|12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.130|25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.130|38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.155|-12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.155|-25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.155|-38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.155|0.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.155|12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.155|25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.155|38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.180|-12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.180|-25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.180|-38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.180|0.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.180|12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.180|25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.180|38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.205|-12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.205|-25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.205|-38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.205|0.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.205|12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.205|25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.205|38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.230|-12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.230|-25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.230|-38.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.230|0.0": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.230|12.7": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.230|25.3": [
+   1,
+   1
+  ],
+  "oracle|hex_nut_m10|0.230|38.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.130|-12.7": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.130|-25.3": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.130|-38.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.130|0.0": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.130|12.7": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.130|25.3": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.130|38.0": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.155|-12.7": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.155|-25.3": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.155|-38.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.155|0.0": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.155|12.7": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.155|25.3": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.155|38.0": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.180|-12.7": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.180|-25.3": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.180|-38.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.180|0.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.180|12.7": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.180|25.3": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.180|38.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.205|-12.7": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.205|-25.3": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.205|-38.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.205|0.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.205|12.7": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.205|25.3": [
+   0,
+   1
+  ],
+  "oracle|screw_m6x10|0.205|38.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.230|-12.7": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.230|-25.3": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.230|-38.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.230|0.0": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.230|12.7": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.230|25.3": [
+   1,
+   1
+  ],
+  "oracle|screw_m6x10|0.230|38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.130|-12.7": [
+   0,
+   1
+  ],
+  "oracle|wood_cube|0.130|-25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.130|-38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.130|0.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.130|12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.130|25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.130|38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.155|-12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.155|-25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.155|-38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.155|0.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.155|12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.155|25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.155|38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.180|-12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.180|-25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.180|-38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.180|0.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.180|12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.180|25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.180|38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.205|-12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.205|-25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.205|-38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.205|0.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.205|12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.205|25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.205|38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.230|-12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.230|-25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.230|-38.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.230|0.0": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.230|12.7": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.230|25.3": [
+   1,
+   1
+  ],
+  "oracle|wood_cube|0.230|38.0": [
+   1,
+   1
+  ]
+ },
+ "summary": {
+  "by_task": {
+   "calib|act|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.3866,
+      0.7812
+     ],
+     "k": 12,
+     "n": 20,
+     "rate": 0.6
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.2582,
+      0.6579
+     ],
+     "k": 9,
+     "n": 20,
+     "rate": 0.45
+    },
+    "trustworthy": {
+     "ci95": [
+      0.2582,
+      0.6579
+     ],
+     "k": 9,
+     "n": 20,
+     "rate": 0.45
+    }
+   },
+   "calib|act|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5313,
+      0.8881
+     ],
+     "k": 15,
+     "n": 20,
+     "rate": 0.75
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.481,
+      0.8545
+     ],
+     "k": 14,
+     "n": 20,
+     "rate": 0.7
+    },
+    "trustworthy": {
+     "ci95": [
+      0.481,
+      0.8545
+     ],
+     "k": 14,
+     "n": 20,
+     "rate": 0.7
+    }
+   },
+   "calib|rule|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.7639,
+      0.9911
+     ],
+     "k": 19,
+     "n": 20,
+     "rate": 0.95
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.6396,
+      0.9476
+     ],
+     "k": 17,
+     "n": 20,
+     "rate": 0.85
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6396,
+      0.9476
+     ],
+     "k": 17,
+     "n": 20,
+     "rate": 0.85
+    }
+   },
+   "calib|rule|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.7639,
+      0.9911
+     ],
+     "k": 19,
+     "n": 20,
+     "rate": 0.95
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.699,
+      0.9721
+     ],
+     "k": 18,
+     "n": 20,
+     "rate": 0.9
+    },
+    "trustworthy": {
+     "ci95": [
+      0.699,
+      0.9721
+     ],
+     "k": 18,
+     "n": 20,
+     "rate": 0.9
+    }
+   },
+   "cloth|act|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.446,
+      0.7365
+     ],
+     "k": 24,
+     "n": 40,
+     "rate": 0.6
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.3294,
+      0.625
+     ],
+     "k": 19,
+     "n": 40,
+     "rate": 0.475
+    },
+    "trustworthy": {
+     "ci95": [
+      0.3294,
+      0.625
+     ],
+     "k": 19,
+     "n": 40,
+     "rate": 0.475
+    }
+   },
+   "cloth|act|off|B": {
+    "abstain": {
+     "ci95": [
+      0.0044,
+      0.1288
+     ],
+     "k": 1,
+     "n": 40,
+     "rate": 0.025
+    },
+    "abstain_reasons": {
+     "NO_DETECTION": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8712,
+      0.9956
+     ],
+     "k": 39,
+     "n": 40,
+     "rate": 0.975
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5098,
+      0.7937
+     ],
+     "k": 26,
+     "n": 39,
+     "rate": 0.6667
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.3294,
+      0.625
+     ],
+     "k": 19,
+     "n": 40,
+     "rate": 0.475
+    },
+    "trustworthy": {
+     "ci95": [
+      0.3386,
+      0.638
+     ],
+     "k": 19,
+     "n": 39,
+     "rate": 0.4872
+    }
+   },
+   "cloth|act|on|A": {
+    "abstain": {
+     "ci95": [
+      0.6524,
+      0.895
+     ],
+     "k": 32,
+     "n": 40,
+     "rate": 0.8
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 26,
+     "LOW_CONFIDENCE": 26,
+     "NO_DETECTION": 1,
+     "REGRASP_LIMIT": 5,
+     "SIZE_MISMATCH": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.105,
+      0.3476
+     ],
+     "k": 8,
+     "n": 40,
+     "rate": 0.2
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.231,
+      0.6682
+     ],
+     "k": 7,
+     "n": 16,
+     "rate": 0.4375
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 9,
+    "success": {
+     "ci95": [
+      0.105,
+      0.3476
+     ],
+     "k": 8,
+     "n": 40,
+     "rate": 0.2
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "k": 8,
+     "n": 8,
+     "rate": 1.0
+    }
+   },
+   "cloth|act|on|B": {
+    "abstain": {
+     "ci95": [
+      0.5202,
+      0.7992
+     ],
+     "k": 27,
+     "n": 40,
+     "rate": 0.675
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 23,
+     "FOOD_UNSURE": 2,
+     "LOW_CONFIDENCE": 23,
+     "NO_DETECTION": 2,
+     "OUTSIDE_VERIFIED_FAN": 1,
+     "PLAN_IK_PATH": 1,
+     "REGRASP_LIMIT": 1,
+     "SIZE_MISMATCH": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.2008,
+      0.4798
+     ],
+     "k": 13,
+     "n": 40,
+     "rate": 0.325
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.6733,
+      0.9102
+     ],
+     "k": 32,
+     "n": 39,
+     "rate": 0.8205
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 9,
+    "success": {
+     "ci95": [
+      0.1419,
+      0.4019
+     ],
+     "k": 10,
+     "n": 40,
+     "rate": 0.25
+    },
+    "trustworthy": {
+     "ci95": [
+      0.4974,
+      0.9182
+     ],
+     "k": 10,
+     "n": 13,
+     "rate": 0.7692
+    }
+   },
+   "cloth|oracle|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.6805,
+      0.9125
+     ],
+     "k": 33,
+     "n": 40,
+     "rate": 0.825
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6805,
+      0.9125
+     ],
+     "k": 33,
+     "n": 40,
+     "rate": 0.825
+    }
+   },
+   "cloth|oracle|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.8712,
+      0.9956
+     ],
+     "k": 39,
+     "n": 40,
+     "rate": 0.975
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8712,
+      0.9956
+     ],
+     "k": 39,
+     "n": 40,
+     "rate": 0.975
+    }
+   },
+   "cloth|rule|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8014,
+      0.9742
+     ],
+     "k": 37,
+     "n": 40,
+     "rate": 0.925
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.6805,
+      0.9125
+     ],
+     "k": 33,
+     "n": 40,
+     "rate": 0.825
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6805,
+      0.9125
+     ],
+     "k": 33,
+     "n": 40,
+     "rate": 0.825
+    }
+   },
+   "cloth|rule|off|B": {
+    "abstain": {
+     "ci95": [
+      0.0044,
+      0.1288
+     ],
+     "k": 1,
+     "n": 40,
+     "rate": 0.025
+    },
+    "abstain_reasons": {
+     "NO_DETECTION": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8712,
+      0.9956
+     ],
+     "k": 39,
+     "n": 40,
+     "rate": 0.975
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.7642,
+      0.9594
+     ],
+     "k": 35,
+     "n": 39,
+     "rate": 0.8974
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.6524,
+      0.895
+     ],
+     "k": 32,
+     "n": 40,
+     "rate": 0.8
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6733,
+      0.9102
+     ],
+     "k": 32,
+     "n": 39,
+     "rate": 0.8205
+    }
+   },
+   "cloth|rule|on|A": {
+    "abstain": {
+     "ci95": [
+      0.6805,
+      0.9125
+     ],
+     "k": 33,
+     "n": 40,
+     "rate": 0.825
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 26,
+     "LOW_CONFIDENCE": 26,
+     "NO_DETECTION": 7,
+     "OUTSIDE_VERIFIED_FAN": 1,
+     "SIZE_MISMATCH": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.0875,
+      0.3195
+     ],
+     "k": 7,
+     "n": 40,
+     "rate": 0.175
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.7167,
+      0.9889
+     ],
+     "k": 15,
+     "n": 16,
+     "rate": 0.9375
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 9,
+    "success": {
+     "ci95": [
+      0.1807,
+      0.4543
+     ],
+     "k": 12,
+     "n": 40,
+     "rate": 0.3
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6457,
+      1.0
+     ],
+     "k": 7,
+     "n": 7,
+     "rate": 1.0
+    }
+   },
+   "cloth|rule|on|B": {
+    "abstain": {
+     "ci95": [
+      0.5202,
+      0.7992
+     ],
+     "k": 27,
+     "n": 40,
+     "rate": 0.675
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 23,
+     "FOOD_UNSURE": 2,
+     "LOW_CONFIDENCE": 23,
+     "NO_DETECTION": 2,
+     "OUTSIDE_VERIFIED_FAN": 1,
+     "PLAN_IK_PATH": 1,
+     "REGRASP_LIMIT": 1,
+     "SIZE_MISMATCH": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.2008,
+      0.4798
+     ],
+     "k": 13,
+     "n": 40,
+     "rate": 0.325
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.7642,
+      0.9594
+     ],
+     "k": 35,
+     "n": 39,
+     "rate": 0.8974
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 6,
+    "success": {
+     "ci95": [
+      0.2008,
+      0.4798
+     ],
+     "k": 13,
+     "n": 40,
+     "rate": 0.325
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7719,
+      1.0
+     ],
+     "k": 13,
+     "n": 13,
+     "rate": 1.0
+    }
+   },
+   "nominal|act|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.4219,
+      0.7149
+     ],
+     "k": 23,
+     "n": 40,
+     "rate": 0.575
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.3071,
+      0.6017
+     ],
+     "k": 18,
+     "n": 40,
+     "rate": 0.45
+    },
+    "trustworthy": {
+     "ci95": [
+      0.3071,
+      0.6017
+     ],
+     "k": 18,
+     "n": 40,
+     "rate": 0.45
+    }
+   },
+   "nominal|act|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.6524,
+      0.895
+     ],
+     "k": 32,
+     "n": 40,
+     "rate": 0.8
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.4703,
+      0.7578
+     ],
+     "k": 25,
+     "n": 40,
+     "rate": 0.625
+    },
+    "trustworthy": {
+     "ci95": [
+      0.4703,
+      0.7578
+     ],
+     "k": 25,
+     "n": 40,
+     "rate": 0.625
+    }
+   },
+   "nominal|act|on|A": {
+    "abstain": {
+     "ci95": [
+      0.3983,
+      0.6929
+     ],
+     "k": 22,
+     "n": 40,
+     "rate": 0.55
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 7,
+     "LOW_CONFIDENCE": 7,
+     "NO_DETECTION": 6,
+     "OUTSIDE_VERIFIED_FAN": 1,
+     "REGRASP_LIMIT": 8,
+     "SIZE_MISMATCH": 3
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.3071,
+      0.6017
+     ],
+     "k": 18,
+     "n": 40,
+     "rate": 0.45
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.4504,
+      0.761
+     ],
+     "k": 21,
+     "n": 34,
+     "rate": 0.6176
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 20,
+    "success": {
+     "ci95": [
+      0.375,
+      0.6706
+     ],
+     "k": 21,
+     "n": 40,
+     "rate": 0.525
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8241,
+      1.0
+     ],
+     "k": 18,
+     "n": 18,
+     "rate": 1.0
+    }
+   },
+   "nominal|act|on|B": {
+    "abstain": {
+     "ci95": [
+      0.1419,
+      0.4019
+     ],
+     "k": 10,
+     "n": 40,
+     "rate": 0.25
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 10,
+     "LOW_CONFIDENCE": 10,
+     "SIZE_MISMATCH": 7
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.5981,
+      0.8581
+     ],
+     "k": 30,
+     "n": 40,
+     "rate": 0.75
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.7389,
+      0.9454
+     ],
+     "k": 35,
+     "n": 40,
+     "rate": 0.875
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 2,
+    "success": {
+     "ci95": [
+      0.375,
+      0.6706
+     ],
+     "k": 21,
+     "n": 40,
+     "rate": 0.525
+    },
+    "trustworthy": {
+     "ci95": [
+      0.5212,
+      0.8334
+     ],
+     "k": 21,
+     "n": 30,
+     "rate": 0.7
+    }
+   },
+   "nominal|oracle|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.6805,
+      0.9125
+     ],
+     "k": 33,
+     "n": 40,
+     "rate": 0.825
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6805,
+      0.9125
+     ],
+     "k": 33,
+     "n": 40,
+     "rate": 0.825
+    }
+   },
+   "nominal|oracle|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.8712,
+      0.9956
+     ],
+     "k": 39,
+     "n": 40,
+     "rate": 0.975
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8712,
+      0.9956
+     ],
+     "k": 39,
+     "n": 40,
+     "rate": 0.975
+    }
+   },
+   "nominal|rule|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.7093,
+      0.9294
+     ],
+     "k": 34,
+     "n": 40,
+     "rate": 0.85
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.5202,
+      0.7992
+     ],
+     "k": 27,
+     "n": 40,
+     "rate": 0.675
+    },
+    "trustworthy": {
+     "ci95": [
+      0.5202,
+      0.7992
+     ],
+     "k": 27,
+     "n": 40,
+     "rate": 0.675
+    }
+   },
+   "nominal|rule|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.8712,
+      0.9956
+     ],
+     "k": 39,
+     "n": 40,
+     "rate": 0.975
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8712,
+      0.9956
+     ],
+     "k": 39,
+     "n": 40,
+     "rate": 0.975
+    }
+   },
+   "nominal|rule|on|A": {
+    "abstain": {
+     "ci95": [
+      0.2851,
+      0.5781
+     ],
+     "k": 17,
+     "n": 40,
+     "rate": 0.425
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 6,
+     "LOW_CONFIDENCE": 7,
+     "NO_DETECTION": 9,
+     "REGRASP_LIMIT": 1,
+     "SIZE_MISMATCH": 3
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.4219,
+      0.7149
+     ],
+     "k": 23,
+     "n": 40,
+     "rate": 0.575
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8091,
+      0.9837
+     ],
+     "k": 32,
+     "n": 34,
+     "rate": 0.9412
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 12,
+    "success": {
+     "ci95": [
+      0.5716,
+      0.8389
+     ],
+     "k": 29,
+     "n": 40,
+     "rate": 0.725
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8569,
+      1.0
+     ],
+     "k": 23,
+     "n": 23,
+     "rate": 1.0
+    }
+   },
+   "nominal|rule|on|B": {
+    "abstain": {
+     "ci95": [
+      0.1419,
+      0.4019
+     ],
+     "k": 10,
+     "n": 40,
+     "rate": 0.25
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 10,
+     "LOW_CONFIDENCE": 10,
+     "SIZE_MISMATCH": 7
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.5981,
+      0.8581
+     ],
+     "k": 30,
+     "n": 40,
+     "rate": 0.75
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 1,
+    "success": {
+     "ci95": [
+      0.5981,
+      0.8581
+     ],
+     "k": 30,
+     "n": 40,
+     "rate": 0.75
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8865,
+      1.0
+     ],
+     "k": 30,
+     "n": 30,
+     "rate": 1.0
+    }
+   },
+   "sector|act|off|A": {
+    "abstain": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 3
+    },
+    "contamination": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9588,
+      0.9951
+     ],
+     "k": 207,
+     "n": 210,
+     "rate": 0.9857
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.3958,
+      0.5294
+     ],
+     "k": 97,
+     "n": 210,
+     "rate": 0.4619
+    },
+    "mis_sort": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "n": 210,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.3316,
+      0.4627
+     ],
+     "k": 83,
+     "n": 210,
+     "rate": 0.3952
+    },
+    "trustworthy": {
+     "ci95": [
+      0.3366,
+      0.4689
+     ],
+     "k": 83,
+     "n": 207,
+     "rate": 0.401
+    }
+   },
+   "sector|oracle|off|A": {
+    "abstain": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.982,
+      1.0
+     ],
+     "k": 210,
+     "n": 210,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9659,
+      0.9974
+     ],
+     "k": 208,
+     "n": 210,
+     "rate": 0.9905
+    },
+    "mis_sort": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "n": 210,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.841,
+      0.9259
+     ],
+     "k": 187,
+     "n": 210,
+     "rate": 0.8905
+    },
+    "trustworthy": {
+     "ci95": [
+      0.841,
+      0.9259
+     ],
+     "k": 187,
+     "n": 210,
+     "rate": 0.8905
+    }
+   },
+   "shift|act|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 13
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.5202,
+      0.7992
+     ],
+     "k": 27,
+     "n": 40,
+     "rate": 0.675
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.0138,
+      0.165
+     ],
+     "k": 2,
+     "n": 40,
+     "rate": 0.05
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.0138,
+      0.165
+     ],
+     "k": 2,
+     "n": 40,
+     "rate": 0.05
+    },
+    "trustworthy": {
+     "ci95": [
+      0.0206,
+      0.2337
+     ],
+     "k": 2,
+     "n": 27,
+     "rate": 0.0741
+    }
+   },
+   "shift|act|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 9
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.625,
+      0.8768
+     ],
+     "k": 31,
+     "n": 40,
+     "rate": 0.775
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.1611,
+      0.4284
+     ],
+     "k": 11,
+     "n": 40,
+     "rate": 0.275
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.0875,
+      0.3195
+     ],
+     "k": 7,
+     "n": 40,
+     "rate": 0.175
+    },
+    "trustworthy": {
+     "ci95": [
+      0.1139,
+      0.3981
+     ],
+     "k": 7,
+     "n": 31,
+     "rate": 0.2258
+    }
+   },
+   "shift|act|on|A": {
+    "abstain": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 3,
+     "LOW_CONFIDENCE": 3,
+     "OUTSIDE_VERIFIED_FAN": 31,
+     "PLAN_IK_PATH": 4,
+     "REGRASP_LIMIT": 3,
+     "SIZE_MISMATCH": 4
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.0,
+      0.3543
+     ],
+     "k": 0,
+     "n": 7,
+     "rate": 0.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 3,
+    "success": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "trustworthy": {
+     "ci95": [
+      null,
+      null
+     ],
+     "k": 0,
+     "n": 0,
+     "rate": null
+    }
+   },
+   "shift|act|on|B": {
+    "abstain": {
+     "ci95": [
+      0.7389,
+      0.9454
+     ],
+     "k": 35,
+     "n": 40,
+     "rate": 0.875
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 10,
+     "LOW_CONFIDENCE": 10,
+     "OUTSIDE_VERIFIED_FAN": 33,
+     "SIZE_MISMATCH": 7
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.0546,
+      0.2611
+     ],
+     "k": 5,
+     "n": 40,
+     "rate": 0.125
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.2505,
+      0.8418
+     ],
+     "k": 4,
+     "n": 7,
+     "rate": 0.5714
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.0138,
+      0.165
+     ],
+     "k": 2,
+     "n": 40,
+     "rate": 0.05
+    },
+    "trustworthy": {
+     "ci95": [
+      0.1176,
+      0.7693
+     ],
+     "k": 2,
+     "n": 5,
+     "rate": 0.4
+    }
+   },
+   "shift|oracle|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 14
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.4951,
+      0.7787
+     ],
+     "k": 26,
+     "n": 40,
+     "rate": 0.65
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.4219,
+      0.7149
+     ],
+     "k": 23,
+     "n": 40,
+     "rate": 0.575
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.375,
+      0.6706
+     ],
+     "k": 21,
+     "n": 40,
+     "rate": 0.525
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6212,
+      0.9149
+     ],
+     "k": 21,
+     "n": 26,
+     "rate": 0.8077
+    }
+   },
+   "shift|oracle|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 8
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.6524,
+      0.895
+     ],
+     "k": 32,
+     "n": 40,
+     "rate": 0.8
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5716,
+      0.8389
+     ],
+     "k": 29,
+     "n": 40,
+     "rate": 0.725
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.5457,
+      0.8193
+     ],
+     "k": 28,
+     "n": 40,
+     "rate": 0.7
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7193,
+      0.9503
+     ],
+     "k": 28,
+     "n": 32,
+     "rate": 0.875
+    }
+   },
+   "shift|rule|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 13
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.5202,
+      0.7992
+     ],
+     "k": 27,
+     "n": 40,
+     "rate": 0.675
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.3294,
+      0.625
+     ],
+     "k": 19,
+     "n": 40,
+     "rate": 0.475
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.2635,
+      0.554
+     ],
+     "k": 16,
+     "n": 40,
+     "rate": 0.4
+    },
+    "trustworthy": {
+     "ci95": [
+      0.4073,
+      0.7549
+     ],
+     "k": 16,
+     "n": 27,
+     "rate": 0.5926
+    }
+   },
+   "shift|rule|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 9
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.625,
+      0.8768
+     ],
+     "k": 31,
+     "n": 40,
+     "rate": 0.775
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5457,
+      0.8193
+     ],
+     "k": 28,
+     "n": 40,
+     "rate": 0.7
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.5202,
+      0.7992
+     ],
+     "k": 27,
+     "n": 40,
+     "rate": 0.675
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7115,
+      0.9487
+     ],
+     "k": 27,
+     "n": 31,
+     "rate": 0.871
+    }
+   },
+   "shift|rule|on|A": {
+    "abstain": {
+     "ci95": [
+      0.8014,
+      0.9742
+     ],
+     "k": 37,
+     "n": 40,
+     "rate": 0.925
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 3,
+     "LOW_CONFIDENCE": 3,
+     "OUTSIDE_VERIFIED_FAN": 31,
+     "PLAN_IK_PATH": 4,
+     "SIZE_MISMATCH": 4
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.0258,
+      0.1986
+     ],
+     "k": 3,
+     "n": 40,
+     "rate": 0.075
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.1582,
+      0.7495
+     ],
+     "k": 3,
+     "n": 7,
+     "rate": 0.4286
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.0258,
+      0.1986
+     ],
+     "k": 3,
+     "n": 40,
+     "rate": 0.075
+    },
+    "trustworthy": {
+     "ci95": [
+      0.4385,
+      1.0
+     ],
+     "k": 3,
+     "n": 3,
+     "rate": 1.0
+    }
+   },
+   "shift|rule|on|B": {
+    "abstain": {
+     "ci95": [
+      0.7389,
+      0.9454
+     ],
+     "k": 35,
+     "n": 40,
+     "rate": 0.875
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 10,
+     "LOW_CONFIDENCE": 10,
+     "OUTSIDE_VERIFIED_FAN": 33,
+     "SIZE_MISMATCH": 7
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.0546,
+      0.2611
+     ],
+     "k": 5,
+     "n": 40,
+     "rate": 0.125
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.6457,
+      1.0
+     ],
+     "k": 7,
+     "n": 7,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.0546,
+      0.2611
+     ],
+     "k": 5,
+     "n": 40,
+     "rate": 0.125
+    },
+    "trustworthy": {
+     "ci95": [
+      0.5655,
+      1.0
+     ],
+     "k": 5,
+     "n": 5,
+     "rate": 1.0
+    }
+   },
+   "unseen|act|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.481,
+      0.8545
+     ],
+     "k": 14,
+     "n": 20,
+     "rate": 0.7
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.4329,
+      0.8188
+     ],
+     "k": 13,
+     "n": 20,
+     "rate": 0.65
+    },
+    "trustworthy": {
+     "ci95": [
+      0.4329,
+      0.8188
+     ],
+     "k": 13,
+     "n": 20,
+     "rate": 0.65
+    }
+   },
+   "unseen|act|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.1119,
+      0.4687
+     ],
+     "k": 5,
+     "n": 20,
+     "rate": 0.25
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.0279,
+      0.301
+     ],
+     "k": 2,
+     "n": 20,
+     "rate": 0.1
+    },
+    "trustworthy": {
+     "ci95": [
+      0.0279,
+      0.301
+     ],
+     "k": 2,
+     "n": 20,
+     "rate": 0.1
+    }
+   },
+   "unseen|act|on|A": {
+    "abstain": {
+     "ci95": [
+      0.1119,
+      0.4687
+     ],
+     "k": 5,
+     "n": 20,
+     "rate": 0.25
+    },
+    "abstain_reasons": {
+     "NO_DETECTION": 2,
+     "OUTSIDE_VERIFIED_FAN": 1,
+     "REGRASP_LIMIT": 2
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.5313,
+      0.8881
+     ],
+     "k": 15,
+     "n": 20,
+     "rate": 0.75
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.481,
+      0.8545
+     ],
+     "k": 14,
+     "n": 20,
+     "rate": 0.7
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 8,
+    "success": {
+     "ci95": [
+      0.6396,
+      0.9476
+     ],
+     "k": 17,
+     "n": 20,
+     "rate": 0.85
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7961,
+      1.0
+     ],
+     "k": 15,
+     "n": 15,
+     "rate": 1.0
+    }
+   },
+   "unseen|act|on|B": {
+    "abstain": {
+     "ci95": [
+      0.0524,
+      0.3604
+     ],
+     "k": 3,
+     "n": 20,
+     "rate": 0.15
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 1,
+     "LOW_CONFIDENCE": 1,
+     "REGRASP_LIMIT": 2
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.6396,
+      0.9476
+     ],
+     "k": 17,
+     "n": 20,
+     "rate": 0.85
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.1455,
+      0.519
+     ],
+     "k": 6,
+     "n": 20,
+     "rate": 0.3
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 7,
+    "success": {
+     "ci95": [
+      0.0279,
+      0.301
+     ],
+     "k": 2,
+     "n": 20,
+     "rate": 0.1
+    },
+    "trustworthy": {
+     "ci95": [
+      0.0329,
+      0.3434
+     ],
+     "k": 2,
+     "n": 17,
+     "rate": 0.1176
+    }
+   },
+   "unseen|oracle|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    }
+   },
+   "unseen|oracle|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    }
+   },
+   "unseen|rule|off|A": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.2993,
+      0.7007
+     ],
+     "k": 10,
+     "n": 20,
+     "rate": 0.5
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.2993,
+      0.7007
+     ],
+     "k": 10,
+     "n": 20,
+     "rate": 0.5
+    },
+    "trustworthy": {
+     "ci95": [
+      0.2993,
+      0.7007
+     ],
+     "k": 10,
+     "n": 20,
+     "rate": 0.5
+    }
+   },
+   "unseen|rule|off|B": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.584,
+      0.9193
+     ],
+     "k": 16,
+     "n": 20,
+     "rate": 0.8
+    },
+    "trustworthy": {
+     "ci95": [
+      0.584,
+      0.9193
+     ],
+     "k": 16,
+     "n": 20,
+     "rate": 0.8
+    }
+   },
+   "unseen|rule|on|A": {
+    "abstain": {
+     "ci95": [
+      0.2993,
+      0.7007
+     ],
+     "k": 10,
+     "n": 20,
+     "rate": 0.5
+    },
+    "abstain_reasons": {
+     "OUTSIDE_VERIFIED_FAN": 3,
+     "PLAN_IK_PATH": 1,
+     "REGRASP_LIMIT": 6
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.2993,
+      0.7007
+     ],
+     "k": 10,
+     "n": 20,
+     "rate": 0.5
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.1455,
+      0.519
+     ],
+     "k": 6,
+     "n": 20,
+     "rate": 0.3
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 14,
+    "success": {
+     "ci95": [
+      0.2993,
+      0.7007
+     ],
+     "k": 10,
+     "n": 20,
+     "rate": 0.5
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7225,
+      1.0
+     ],
+     "k": 10,
+     "n": 10,
+     "rate": 1.0
+    }
+   },
+   "unseen|rule|on|B": {
+    "abstain": {
+     "ci95": [
+      0.0279,
+      0.301
+     ],
+     "k": 2,
+     "n": 20,
+     "rate": 0.1
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 1,
+     "LOW_CONFIDENCE": 1,
+     "NO_DETECTION": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.699,
+      0.9721
+     ],
+     "k": 18,
+     "n": 20,
+     "rate": 0.9
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n": 20,
+    "regrasp_episodes": 5,
+    "success": {
+     "ci95": [
+      0.7639,
+      0.9911
+     ],
+     "k": 19,
+     "n": 20,
+     "rate": 0.95
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8241,
+      1.0
+     ],
+     "k": 18,
+     "n": 18,
+     "rate": 1.0
+    }
+   }
+  },
+  "generalization": {
+   "cloth|act|A": -2.5,
+   "cloth|act|B": 15.0,
+   "cloth|oracle|A": 0.0,
+   "cloth|oracle|B": 0.0,
+   "cloth|rule|A": -15.0,
+   "cloth|rule|B": 17.5,
+   "shift|act|A": 40.0,
+   "shift|act|B": 45.0,
+   "shift|oracle|A": 30.0,
+   "shift|oracle|B": 27.5,
+   "shift|rule|A": 27.5,
+   "shift|rule|B": 30.0
+  },
+  "groups": {
+   "calib|act|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5202,
+      0.7992
+     ],
+     "k": 27,
+     "n": 40,
+     "rate": 0.675
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.4219,
+      0.7149
+     ],
+     "k": 23,
+     "n": 40,
+     "rate": 0.575
+    },
+    "trustworthy": {
+     "ci95": [
+      0.4219,
+      0.7149
+     ],
+     "k": 23,
+     "n": 40,
+     "rate": 0.575
+    }
+   },
+   "calib|rule|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.835,
+      0.9862
+     ],
+     "k": 38,
+     "n": 40,
+     "rate": 0.95
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.7389,
+      0.9454
+     ],
+     "k": 35,
+     "n": 40,
+     "rate": 0.875
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7389,
+      0.9454
+     ],
+     "k": 35,
+     "n": 40,
+     "rate": 0.875
+    }
+   },
+   "cloth|act|off": {
+    "abstain": {
+     "ci95": [
+      0.0022,
+      0.0675
+     ],
+     "k": 1,
+     "n": 80,
+     "rate": 0.0125
+    },
+    "abstain_reasons": {
+     "NO_DETECTION": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9325,
+      0.9978
+     ],
+     "k": 79,
+     "n": 80,
+     "rate": 0.9875
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5228,
+      0.7307
+     ],
+     "k": 50,
+     "n": 79,
+     "rate": 0.6329
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.3692,
+      0.583
+     ],
+     "k": 38,
+     "n": 80,
+     "rate": 0.475
+    },
+    "trustworthy": {
+     "ci95": [
+      0.3743,
+      0.5895
+     ],
+     "k": 38,
+     "n": 79,
+     "rate": 0.481
+    }
+   },
+   "cloth|act|on": {
+    "abstain": {
+     "ci95": [
+      0.6318,
+      0.8214
+     ],
+     "k": 59,
+     "n": 80,
+     "rate": 0.7375
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 49,
+     "FOOD_UNSURE": 2,
+     "LOW_CONFIDENCE": 49,
+     "NO_DETECTION": 3,
+     "OUTSIDE_VERIFIED_FAN": 1,
+     "PLAN_IK_PATH": 1,
+     "REGRASP_LIMIT": 6,
+     "SIZE_MISMATCH": 2
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.1786,
+      0.3682
+     ],
+     "k": 21,
+     "n": 80,
+     "rate": 0.2625
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5786,
+      0.8123
+     ],
+     "k": 39,
+     "n": 55,
+     "rate": 0.7091
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 18,
+    "success": {
+     "ci95": [
+      0.1473,
+      0.3279
+     ],
+     "k": 18,
+     "n": 80,
+     "rate": 0.225
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6536,
+      0.9502
+     ],
+     "k": 18,
+     "n": 21,
+     "rate": 0.8571
+    }
+   },
+   "cloth|oracle|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9542,
+      1.0
+     ],
+     "k": 80,
+     "n": 80,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9542,
+      1.0
+     ],
+     "k": 80,
+     "n": 80,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.8149,
+      0.9485
+     ],
+     "k": 72,
+     "n": 80,
+     "rate": 0.9
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8149,
+      0.9485
+     ],
+     "k": 72,
+     "n": 80,
+     "rate": 0.9
+    }
+   },
+   "cloth|rule|off": {
+    "abstain": {
+     "ci95": [
+      0.0022,
+      0.0675
+     ],
+     "k": 1,
+     "n": 80,
+     "rate": 0.0125
+    },
+    "abstain_reasons": {
+     "NO_DETECTION": 1
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9325,
+      0.9978
+     ],
+     "k": 79,
+     "n": 80,
+     "rate": 0.9875
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8282,
+      0.9564
+     ],
+     "k": 72,
+     "n": 79,
+     "rate": 0.9114
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.7134,
+      0.8829
+     ],
+     "k": 65,
+     "n": 80,
+     "rate": 0.8125
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7242,
+      0.8914
+     ],
+     "k": 65,
+     "n": 79,
+     "rate": 0.8228
+    }
+   },
+   "cloth|rule|on": {
+    "abstain": {
+     "ci95": [
+      0.6452,
+      0.8319
+     ],
+     "k": 60,
+     "n": 80,
+     "rate": 0.75
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 49,
+     "FOOD_UNSURE": 2,
+     "LOW_CONFIDENCE": 49,
+     "NO_DETECTION": 9,
+     "OUTSIDE_VERIFIED_FAN": 2,
+     "PLAN_IK_PATH": 1,
+     "REGRASP_LIMIT": 1,
+     "SIZE_MISMATCH": 2
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.1681,
+      0.3548
+     ],
+     "k": 20,
+     "n": 80,
+     "rate": 0.25
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8042,
+      0.9605
+     ],
+     "k": 50,
+     "n": 55,
+     "rate": 0.9091
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 15,
+    "success": {
+     "ci95": [
+      0.2215,
+      0.4207
+     ],
+     "k": 25,
+     "n": 80,
+     "rate": 0.3125
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8389,
+      1.0
+     ],
+     "k": 20,
+     "n": 20,
+     "rate": 1.0
+    }
+   },
+   "nominal|act|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9542,
+      1.0
+     ],
+     "k": 80,
+     "n": 80,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5793,
+      0.7785
+     ],
+     "k": 55,
+     "n": 80,
+     "rate": 0.6875
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.429,
+      0.6425
+     ],
+     "k": 43,
+     "n": 80,
+     "rate": 0.5375
+    },
+    "trustworthy": {
+     "ci95": [
+      0.429,
+      0.6425
+     ],
+     "k": 43,
+     "n": 80,
+     "rate": 0.5375
+    }
+   },
+   "nominal|act|on": {
+    "abstain": {
+     "ci95": [
+      0.2996,
+      0.5095
+     ],
+     "k": 32,
+     "n": 80,
+     "rate": 0.4
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 17,
+     "LOW_CONFIDENCE": 17,
+     "NO_DETECTION": 6,
+     "OUTSIDE_VERIFIED_FAN": 1,
+     "REGRASP_LIMIT": 8,
+     "SIZE_MISMATCH": 10
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.4905,
+      0.7004
+     ],
+     "k": 48,
+     "n": 80,
+     "rate": 0.6
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.6479,
+      0.8402
+     ],
+     "k": 56,
+     "n": 74,
+     "rate": 0.7568
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 22,
+    "success": {
+     "ci95": [
+      0.417,
+      0.6308
+     ],
+     "k": 42,
+     "n": 80,
+     "rate": 0.525
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6806,
+      0.8981
+     ],
+     "k": 39,
+     "n": 48,
+     "rate": 0.8125
+    }
+   },
+   "nominal|oracle|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9542,
+      1.0
+     ],
+     "k": 80,
+     "n": 80,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9542,
+      1.0
+     ],
+     "k": 80,
+     "n": 80,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.8149,
+      0.9485
+     ],
+     "k": 72,
+     "n": 80,
+     "rate": 0.9
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8149,
+      0.9485
+     ],
+     "k": 72,
+     "n": 80,
+     "rate": 0.9
+    }
+   },
+   "nominal|rule|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9542,
+      1.0
+     ],
+     "k": 80,
+     "n": 80,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.8459,
+      0.9652
+     ],
+     "k": 74,
+     "n": 80,
+     "rate": 0.925
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.7274,
+      0.8928
+     ],
+     "k": 66,
+     "n": 80,
+     "rate": 0.825
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7274,
+      0.8928
+     ],
+     "k": 66,
+     "n": 80,
+     "rate": 0.825
+    }
+   },
+   "nominal|rule|on": {
+    "abstain": {
+     "ci95": [
+      0.2435,
+      0.4464
+     ],
+     "k": 27,
+     "n": 80,
+     "rate": 0.3375
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 16,
+     "LOW_CONFIDENCE": 17,
+     "NO_DETECTION": 9,
+     "REGRASP_LIMIT": 1,
+     "SIZE_MISMATCH": 10
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.5536,
+      0.7565
+     ],
+     "k": 53,
+     "n": 80,
+     "rate": 0.6625
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9067,
+      0.9926
+     ],
+     "k": 72,
+     "n": 74,
+     "rate": 0.973
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 13,
+    "success": {
+     "ci95": [
+      0.6318,
+      0.8214
+     ],
+     "k": 59,
+     "n": 80,
+     "rate": 0.7375
+    },
+    "trustworthy": {
+     "ci95": [
+      0.9324,
+      1.0
+     ],
+     "k": 53,
+     "n": 53,
+     "rate": 1.0
+    }
+   },
+   "sector|act|off": {
+    "abstain": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 3
+    },
+    "contamination": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9588,
+      0.9951
+     ],
+     "k": 207,
+     "n": 210,
+     "rate": 0.9857
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.3958,
+      0.5294
+     ],
+     "k": 97,
+     "n": 210,
+     "rate": 0.4619
+    },
+    "mis_sort": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "n": 210,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.3316,
+      0.4627
+     ],
+     "k": 83,
+     "n": 210,
+     "rate": 0.3952
+    },
+    "trustworthy": {
+     "ci95": [
+      0.3366,
+      0.4689
+     ],
+     "k": 83,
+     "n": 207,
+     "rate": 0.401
+    }
+   },
+   "sector|oracle|off": {
+    "abstain": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.982,
+      1.0
+     ],
+     "k": 210,
+     "n": 210,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9659,
+      0.9974
+     ],
+     "k": 208,
+     "n": 210,
+     "rate": 0.9905
+    },
+    "mis_sort": {
+     "ci95": [
+      0.0,
+      0.018
+     ],
+     "k": 0,
+     "n": 210,
+     "rate": 0.0
+    },
+    "n": 210,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.841,
+      0.9259
+     ],
+     "k": 187,
+     "n": 210,
+     "rate": 0.8905
+    },
+    "trustworthy": {
+     "ci95": [
+      0.841,
+      0.9259
+     ],
+     "k": 187,
+     "n": 210,
+     "rate": 0.8905
+    }
+   },
+   "shift|act|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 22
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.6186,
+      0.8108
+     ],
+     "k": 58,
+     "n": 80,
+     "rate": 0.725
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.0975,
+      0.2584
+     ],
+     "k": 13,
+     "n": 80,
+     "rate": 0.1625
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.0603,
+      0.2002
+     ],
+     "k": 9,
+     "n": 80,
+     "rate": 0.1125
+    },
+    "trustworthy": {
+     "ci95": [
+      0.0838,
+      0.2693
+     ],
+     "k": 9,
+     "n": 58,
+     "rate": 0.1552
+    }
+   },
+   "shift|act|on": {
+    "abstain": {
+     "ci95": [
+      0.8619,
+      0.973
+     ],
+     "k": 75,
+     "n": 80,
+     "rate": 0.9375
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 13,
+     "LOW_CONFIDENCE": 13,
+     "OUTSIDE_VERIFIED_FAN": 64,
+     "PLAN_IK_PATH": 4,
+     "REGRASP_LIMIT": 3,
+     "SIZE_MISMATCH": 11
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.027,
+      0.1381
+     ],
+     "k": 5,
+     "n": 80,
+     "rate": 0.0625
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.1172,
+      0.5465
+     ],
+     "k": 4,
+     "n": 14,
+     "rate": 0.2857
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 3,
+    "success": {
+     "ci95": [
+      0.0069,
+      0.0866
+     ],
+     "k": 2,
+     "n": 80,
+     "rate": 0.025
+    },
+    "trustworthy": {
+     "ci95": [
+      0.1176,
+      0.7693
+     ],
+     "k": 2,
+     "n": 5,
+     "rate": 0.4
+    }
+   },
+   "shift|oracle|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 22
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.6186,
+      0.8108
+     ],
+     "k": 58,
+     "n": 80,
+     "rate": 0.725
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5408,
+      0.7455
+     ],
+     "k": 52,
+     "n": 80,
+     "rate": 0.65
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.5029,
+      0.7118
+     ],
+     "k": 49,
+     "n": 80,
+     "rate": 0.6125
+    },
+    "trustworthy": {
+     "ci95": [
+      0.7307,
+      0.9162
+     ],
+     "k": 49,
+     "n": 58,
+     "rate": 0.8448
+    }
+   },
+   "shift|rule|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "abstain_reasons": {
+     "PLAN_IK_PATH": 22
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.6186,
+      0.8108
+     ],
+     "k": 58,
+     "n": 80,
+     "rate": 0.725
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.478,
+      0.6889
+     ],
+     "k": 47,
+     "n": 80,
+     "rate": 0.5875
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.429,
+      0.6425
+     ],
+     "k": 43,
+     "n": 80,
+     "rate": 0.5375
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6162,
+      0.8365
+     ],
+     "k": 43,
+     "n": 58,
+     "rate": 0.7414
+    }
+   },
+   "shift|rule|on": {
+    "abstain": {
+     "ci95": [
+      0.8149,
+      0.9485
+     ],
+     "k": 72,
+     "n": 80,
+     "rate": 0.9
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 13,
+     "LOW_CONFIDENCE": 13,
+     "OUTSIDE_VERIFIED_FAN": 64,
+     "PLAN_IK_PATH": 4,
+     "SIZE_MISMATCH": 11
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.0515,
+      0.1851
+     ],
+     "k": 8,
+     "n": 80,
+     "rate": 0.1
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.4535,
+      0.8828
+     ],
+     "k": 10,
+     "n": 14,
+     "rate": 0.7143
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n": 80,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.0515,
+      0.1851
+     ],
+     "k": 8,
+     "n": 80,
+     "rate": 0.1
+    },
+    "trustworthy": {
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "k": 8,
+     "n": 8,
+     "rate": 1.0
+    }
+   },
+   "unseen|act|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.3294,
+      0.625
+     ],
+     "k": 19,
+     "n": 40,
+     "rate": 0.475
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.2422,
+      0.5297
+     ],
+     "k": 15,
+     "n": 40,
+     "rate": 0.375
+    },
+    "trustworthy": {
+     "ci95": [
+      0.2422,
+      0.5297
+     ],
+     "k": 15,
+     "n": 40,
+     "rate": 0.375
+    }
+   },
+   "unseen|act|on": {
+    "abstain": {
+     "ci95": [
+      0.105,
+      0.3476
+     ],
+     "k": 8,
+     "n": 40,
+     "rate": 0.2
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 1,
+     "LOW_CONFIDENCE": 1,
+     "NO_DETECTION": 2,
+     "OUTSIDE_VERIFIED_FAN": 1,
+     "REGRASP_LIMIT": 4
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.6524,
+      0.895
+     ],
+     "k": 32,
+     "n": 40,
+     "rate": 0.8
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.352,
+      0.648
+     ],
+     "k": 20,
+     "n": 40,
+     "rate": 0.5
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 15,
+    "success": {
+     "ci95": [
+      0.3294,
+      0.625
+     ],
+     "k": 19,
+     "n": 40,
+     "rate": 0.475
+    },
+    "trustworthy": {
+     "ci95": [
+      0.3645,
+      0.6913
+     ],
+     "k": 17,
+     "n": 32,
+     "rate": 0.5312
+    }
+   },
+   "unseen|oracle|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "trustworthy": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    }
+   },
+   "unseen|rule|off": {
+    "abstain": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "abstain_reasons": {},
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.9124,
+      1.0
+     ],
+     "k": 40,
+     "n": 40,
+     "rate": 1.0
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.5981,
+      0.8581
+     ],
+     "k": 30,
+     "n": 40,
+     "rate": 0.75
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 0,
+    "success": {
+     "ci95": [
+      0.4951,
+      0.7787
+     ],
+     "k": 26,
+     "n": 40,
+     "rate": 0.65
+    },
+    "trustworthy": {
+     "ci95": [
+      0.4951,
+      0.7787
+     ],
+     "k": 26,
+     "n": 40,
+     "rate": 0.65
+    }
+   },
+   "unseen|rule|on": {
+    "abstain": {
+     "ci95": [
+      0.1807,
+      0.4543
+     ],
+     "k": 12,
+     "n": 40,
+     "rate": 0.3
+    },
+    "abstain_reasons": {
+     "AMBIGUOUS_CLASS": 1,
+     "LOW_CONFIDENCE": 1,
+     "NO_DETECTION": 1,
+     "OUTSIDE_VERIFIED_FAN": 3,
+     "PLAN_IK_PATH": 1,
+     "REGRASP_LIMIT": 6
+    },
+    "contamination": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "coverage": {
+     "ci95": [
+      0.5457,
+      0.8193
+     ],
+     "k": 28,
+     "n": 40,
+     "rate": 0.7
+    },
+    "grasp_sr": {
+     "ci95": [
+      0.4951,
+      0.7787
+     ],
+     "k": 26,
+     "n": 40,
+     "rate": 0.65
+    },
+    "mis_sort": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n": 40,
+    "regrasp_episodes": 19,
+    "success": {
+     "ci95": [
+      0.5716,
+      0.8389
+     ],
+     "k": 29,
+     "n": 40,
+     "rate": 0.725
+    },
+    "trustworthy": {
+     "ci95": [
+      0.8794,
+      1.0
+     ],
+     "k": 28,
+     "n": 28,
+     "rate": 1.0
+    }
+   }
+  },
+  "paired": {
+   "cloth|act": {
+    "abstain_recall": {
+     "ci95": [
+      0.7216,
+      0.9328
+     ],
+     "k": 36,
+     "n": 42,
+     "rate": 0.8571
+    },
+    "false_abstain": {
+     "ci95": [
+      0.4472,
+      0.744
+     ],
+     "k": 23,
+     "n": 38,
+     "rate": 0.6053
+    },
+    "harm_after_pass": {
+     "ci95": [
+      0.0128,
+      0.1045
+     ],
+     "k": 3,
+     "n": 80,
+     "rate": 0.0375
+    },
+    "n_pairs": 80,
+    "rescue_rate": {
+     "ci95": [
+      0.0246,
+      0.1901
+     ],
+     "k": 3,
+     "n": 42,
+     "rate": 0.0714
+    }
+   },
+   "cloth|act|A": {
+    "abstain_recall": {
+     "ci95": [
+      0.7733,
+      0.9915
+     ],
+     "k": 20,
+     "n": 21,
+     "rate": 0.9524
+    },
+    "false_abstain": {
+     "ci95": [
+      0.4104,
+      0.8085
+     ],
+     "k": 12,
+     "n": 19,
+     "rate": 0.6316
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0085,
+      0.2267
+     ],
+     "k": 1,
+     "n": 21,
+     "rate": 0.0476
+    }
+   },
+   "cloth|act|B": {
+    "abstain_recall": {
+     "ci95": [
+      0.5491,
+      0.8937
+     ],
+     "k": 16,
+     "n": 21,
+     "rate": 0.7619
+    },
+    "false_abstain": {
+     "ci95": [
+      0.3628,
+      0.7686
+     ],
+     "k": 11,
+     "n": 19,
+     "rate": 0.5789
+    },
+    "harm_after_pass": {
+     "ci95": [
+      0.0258,
+      0.1986
+     ],
+     "k": 3,
+     "n": 40,
+     "rate": 0.075
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0265,
+      0.2891
+     ],
+     "k": 2,
+     "n": 21,
+     "rate": 0.0952
+    }
+   },
+   "cloth|rule": {
+    "abstain_recall": {
+     "ci95": [
+      0.7961,
+      1.0
+     ],
+     "k": 15,
+     "n": 15,
+     "rate": 1.0
+    },
+    "false_abstain": {
+     "ci95": [
+      0.572,
+      0.7911
+     ],
+     "k": 45,
+     "n": 65,
+     "rate": 0.6923
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n_pairs": 80,
+    "rescue_rate": {
+     "ci95": [
+      -0.0,
+      0.2039
+     ],
+     "k": 0,
+     "n": 15,
+     "rate": 0.0
+    }
+   },
+   "cloth|rule|A": {
+    "abstain_recall": {
+     "ci95": [
+      0.6457,
+      1.0
+     ],
+     "k": 7,
+     "n": 7,
+     "rate": 1.0
+    },
+    "false_abstain": {
+     "ci95": [
+      0.6225,
+      0.8932
+     ],
+     "k": 26,
+     "n": 33,
+     "rate": 0.7879
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.3543
+     ],
+     "k": 0,
+     "n": 7,
+     "rate": 0.0
+    }
+   },
+   "cloth|rule|B": {
+    "abstain_recall": {
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "k": 8,
+     "n": 8,
+     "rate": 1.0
+    },
+    "false_abstain": {
+     "ci95": [
+      0.4226,
+      0.7448
+     ],
+     "k": 19,
+     "n": 32,
+     "rate": 0.5938
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "k": 0,
+     "n": 8,
+     "rate": 0.0
+    }
+   },
+   "nominal|act": {
+    "abstain_recall": {
+     "ci95": [
+      0.461,
+      0.7594
+     ],
+     "k": 23,
+     "n": 37,
+     "rate": 0.6216
+    },
+    "false_abstain": {
+     "ci95": [
+      0.1142,
+      0.3521
+     ],
+     "k": 9,
+     "n": 43,
+     "rate": 0.2093
+    },
+    "harm_after_pass": {
+     "ci95": [
+      0.0603,
+      0.2002
+     ],
+     "k": 9,
+     "n": 80,
+     "rate": 0.1125
+    },
+    "n_pairs": 80,
+    "rescue_rate": {
+     "ci95": [
+      0.0765,
+      0.3114
+     ],
+     "k": 6,
+     "n": 37,
+     "rate": 0.1622
+    }
+   },
+   "nominal|act|A": {
+    "abstain_recall": {
+     "ci95": [
+      0.6148,
+      0.9269
+     ],
+     "k": 18,
+     "n": 22,
+     "rate": 0.8182
+    },
+    "false_abstain": {
+     "ci95": [
+      0.09,
+      0.4522
+     ],
+     "k": 4,
+     "n": 18,
+     "rate": 0.2222
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.1012,
+      0.4344
+     ],
+     "k": 5,
+     "n": 22,
+     "rate": 0.2273
+    }
+   },
+   "nominal|act|B": {
+    "abstain_recall": {
+     "ci95": [
+      0.1518,
+      0.5829
+     ],
+     "k": 5,
+     "n": 15,
+     "rate": 0.3333
+    },
+    "false_abstain": {
+     "ci95": [
+      0.0886,
+      0.3913
+     ],
+     "k": 5,
+     "n": 25,
+     "rate": 0.2
+    },
+    "harm_after_pass": {
+     "ci95": [
+      0.1232,
+      0.375
+     ],
+     "k": 9,
+     "n": 40,
+     "rate": 0.225
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0119,
+      0.2982
+     ],
+     "k": 1,
+     "n": 15,
+     "rate": 0.0667
+    }
+   },
+   "nominal|rule": {
+    "abstain_recall": {
+     "ci95": [
+      0.6853,
+      0.9873
+     ],
+     "k": 13,
+     "n": 14,
+     "rate": 0.9286
+    },
+    "false_abstain": {
+     "ci95": [
+      0.1308,
+      0.3251
+     ],
+     "k": 14,
+     "n": 66,
+     "rate": 0.2121
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n_pairs": 80,
+    "rescue_rate": {
+     "ci95": [
+      0.1172,
+      0.5465
+     ],
+     "k": 4,
+     "n": 14,
+     "rate": 0.2857
+    }
+   },
+   "nominal|rule|A": {
+    "abstain_recall": {
+     "ci95": [
+      0.6669,
+      0.9863
+     ],
+     "k": 12,
+     "n": 13,
+     "rate": 0.9231
+    },
+    "false_abstain": {
+     "ci95": [
+      0.0818,
+      0.367
+     ],
+     "k": 5,
+     "n": 27,
+     "rate": 0.1852
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.1268,
+      0.5763
+     ],
+     "k": 4,
+     "n": 13,
+     "rate": 0.3077
+    }
+   },
+   "nominal|rule|B": {
+    "abstain_recall": {
+     "ci95": [
+      0.2065,
+      1.0
+     ],
+     "k": 1,
+     "n": 1,
+     "rate": 1.0
+    },
+    "false_abstain": {
+     "ci95": [
+      0.1265,
+      0.3834
+     ],
+     "k": 9,
+     "n": 39,
+     "rate": 0.2308
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.7935
+     ],
+     "k": 0,
+     "n": 1,
+     "rate": 0.0
+    }
+   },
+   "shift|act": {
+    "abstain_recall": {
+     "ci95": [
+      0.883,
+      0.9855
+     ],
+     "k": 68,
+     "n": 71,
+     "rate": 0.9577
+    },
+    "false_abstain": {
+     "ci95": [
+      0.4526,
+      0.9368
+     ],
+     "k": 7,
+     "n": 9,
+     "rate": 0.7778
+    },
+    "harm_after_pass": {
+     "ci95": [
+      0.0128,
+      0.1045
+     ],
+     "k": 3,
+     "n": 80,
+     "rate": 0.0375
+    },
+    "n_pairs": 80,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.0513
+     ],
+     "k": 0,
+     "n": 71,
+     "rate": 0.0
+    }
+   },
+   "shift|act|A": {
+    "abstain_recall": {
+     "ci95": [
+      0.9082,
+      1.0
+     ],
+     "k": 38,
+     "n": 38,
+     "rate": 1.0
+    },
+    "false_abstain": {
+     "ci95": [
+      0.3424,
+      1.0
+     ],
+     "k": 2,
+     "n": 2,
+     "rate": 1.0
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.0918
+     ],
+     "k": 0,
+     "n": 38,
+     "rate": 0.0
+    }
+   },
+   "shift|act|B": {
+    "abstain_recall": {
+     "ci95": [
+      0.7643,
+      0.9686
+     ],
+     "k": 30,
+     "n": 33,
+     "rate": 0.9091
+    },
+    "false_abstain": {
+     "ci95": [
+      0.3589,
+      0.9178
+     ],
+     "k": 5,
+     "n": 7,
+     "rate": 0.7143
+    },
+    "harm_after_pass": {
+     "ci95": [
+      0.0258,
+      0.1986
+     ],
+     "k": 3,
+     "n": 40,
+     "rate": 0.075
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.1043
+     ],
+     "k": 0,
+     "n": 33,
+     "rate": 0.0
+    }
+   },
+   "shift|rule": {
+    "abstain_recall": {
+     "ci95": [
+      0.9059,
+      1.0
+     ],
+     "k": 37,
+     "n": 37,
+     "rate": 1.0
+    },
+    "false_abstain": {
+     "ci95": [
+      0.6738,
+      0.9026
+     ],
+     "k": 35,
+     "n": 43,
+     "rate": 0.814
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0458
+     ],
+     "k": 0,
+     "n": 80,
+     "rate": 0.0
+    },
+    "n_pairs": 80,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.0941
+     ],
+     "k": 0,
+     "n": 37,
+     "rate": 0.0
+    }
+   },
+   "shift|rule|A": {
+    "abstain_recall": {
+     "ci95": [
+      0.862,
+      1.0
+     ],
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "false_abstain": {
+     "ci95": [
+      0.5699,
+      0.9341
+     ],
+     "k": 13,
+     "n": 16,
+     "rate": 0.8125
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.138
+     ],
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "shift|rule|B": {
+    "abstain_recall": {
+     "ci95": [
+      0.7719,
+      1.0
+     ],
+     "k": 13,
+     "n": 13,
+     "rate": 1.0
+    },
+    "false_abstain": {
+     "ci95": [
+      0.633,
+      0.9182
+     ],
+     "k": 22,
+     "n": 27,
+     "rate": 0.8148
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.2281
+     ],
+     "k": 0,
+     "n": 13,
+     "rate": 0.0
+    }
+   },
+   "unseen|act": {
+    "abstain_recall": {
+     "ci95": [
+      0.1428,
+      0.4758
+     ],
+     "k": 7,
+     "n": 25,
+     "rate": 0.28
+    },
+    "false_abstain": {
+     "ci95": [
+      0.0119,
+      0.2982
+     ],
+     "k": 1,
+     "n": 15,
+     "rate": 0.0667
+    },
+    "harm_after_pass": {
+     "ci95": [
+      0.2422,
+      0.5297
+     ],
+     "k": 15,
+     "n": 40,
+     "rate": 0.375
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.064,
+      0.3465
+     ],
+     "k": 4,
+     "n": 25,
+     "rate": 0.16
+    }
+   },
+   "unseen|act|A": {
+    "abstain_recall": {
+     "ci95": [
+      0.2505,
+      0.8418
+     ],
+     "k": 4,
+     "n": 7,
+     "rate": 0.5714
+    },
+    "false_abstain": {
+     "ci95": [
+      0.0137,
+      0.3331
+     ],
+     "k": 1,
+     "n": 13,
+     "rate": 0.0769
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n_pairs": 20,
+    "rescue_rate": {
+     "ci95": [
+      0.2505,
+      0.8418
+     ],
+     "k": 4,
+     "n": 7,
+     "rate": 0.5714
+    }
+   },
+   "unseen|act|B": {
+    "abstain_recall": {
+     "ci95": [
+      0.0584,
+      0.3922
+     ],
+     "k": 3,
+     "n": 18,
+     "rate": 0.1667
+    },
+    "false_abstain": {
+     "ci95": [
+      0.0,
+      0.6576
+     ],
+     "k": 0,
+     "n": 2,
+     "rate": 0.0
+    },
+    "harm_after_pass": {
+     "ci95": [
+      0.5313,
+      0.8881
+     ],
+     "k": 15,
+     "n": 20,
+     "rate": 0.75
+    },
+    "n_pairs": 20,
+    "rescue_rate": {
+     "ci95": [
+      0.0,
+      0.1759
+     ],
+     "k": 0,
+     "n": 18,
+     "rate": 0.0
+    }
+   },
+   "unseen|rule": {
+    "abstain_recall": {
+     "ci95": [
+      0.268,
+      0.732
+     ],
+     "k": 7,
+     "n": 14,
+     "rate": 0.5
+    },
+    "false_abstain": {
+     "ci95": [
+      0.0851,
+      0.3788
+     ],
+     "k": 5,
+     "n": 26,
+     "rate": 0.1923
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.0876
+     ],
+     "k": 0,
+     "n": 40,
+     "rate": 0.0
+    },
+    "n_pairs": 40,
+    "rescue_rate": {
+     "ci95": [
+      0.268,
+      0.732
+     ],
+     "k": 7,
+     "n": 14,
+     "rate": 0.5
+    }
+   },
+   "unseen|rule|A": {
+    "abstain_recall": {
+     "ci95": [
+      0.3127,
+      0.8318
+     ],
+     "k": 6,
+     "n": 10,
+     "rate": 0.6
+    },
+    "false_abstain": {
+     "ci95": [
+      0.1682,
+      0.6873
+     ],
+     "k": 4,
+     "n": 10,
+     "rate": 0.4
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n_pairs": 20,
+    "rescue_rate": {
+     "ci95": [
+      0.1682,
+      0.6873
+     ],
+     "k": 4,
+     "n": 10,
+     "rate": 0.4
+    }
+   },
+   "unseen|rule|B": {
+    "abstain_recall": {
+     "ci95": [
+      0.0456,
+      0.6994
+     ],
+     "k": 1,
+     "n": 4,
+     "rate": 0.25
+    },
+    "false_abstain": {
+     "ci95": [
+      0.0111,
+      0.2833
+     ],
+     "k": 1,
+     "n": 16,
+     "rate": 0.0625
+    },
+    "harm_after_pass": {
+     "ci95": [
+      -0.0,
+      0.1611
+     ],
+     "k": 0,
+     "n": 20,
+     "rate": 0.0
+    },
+    "n_pairs": 20,
+    "rescue_rate": {
+     "ci95": [
+      0.3006,
+      0.9544
+     ],
+     "k": 3,
+     "n": 4,
+     "rate": 0.75
+    }
+   }
+  }
+ }
+}
